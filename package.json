@@ -1,0 +1,28 @@
+{
+  "name": "geography-generator",
+  "version": "1.0.0",
+  "description": "A geography data generator using D3",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node --esm src/index.ts"
+  },
+  "dependencies": {
+    "d3-fetch": "^3.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/d3-fetch": "3.0.7",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "keywords": [
+    "geography",
+    "d3",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT"
+}
